@@ -1,5 +1,3 @@
-# ECOMMERCE-360
-E-commerce Business Intelligence and Analytics Dashboard using Tableau
 # ECOMMERCE 360° – Business Intelligence & Analytics Dashboard
 
 ## Project Overview
