@@ -32,12 +32,15 @@ The project transforms raw e-commerce data into meaningful visual insights throu
 
 ### 1. Executive Sales Overview
 Provides a high-level view of e-commerce business performance through key metrics, monthly revenue trends, category-wise sales, payment methods, and order status analysis.
+![Executive Sales Overview](Executive%20sales%20overview.png)
 
 ### 2. Product & Sales Intelligence
 Focuses on product and sales performance through top products, category-wise profit, city-wise revenue, monthly profit trends, and sales channel analysis.
+![Product & Sales Intelligence](Product%20%26%20sales%20intelligence.png)
 
 ### 3. Customer Intelligence
 Analyses customer behaviour through customer segments, revenue by segment, customer ratings, delivery performance, and top customer analysis.
+![Customer Intelligence](Customer%20intelligence.png)
 
 ## Key Performance Indicators (KPIs)
 
