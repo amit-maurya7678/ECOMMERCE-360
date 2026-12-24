@@ -22,6 +22,7 @@ This project focuses on analysing e-commerce sales, product performance, and cus
 - Average Order Value
 - Average Customer Rating
 - Average Delivery Days
+- Orders per Customer
 
 ## Dataset Overview
 The project uses a sample e-commerce dataset containing 700 order records and 232 unique customers.
